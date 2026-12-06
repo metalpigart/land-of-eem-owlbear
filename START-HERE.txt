@@ -1,4 +1,6 @@
-LAND OF EEM OWLBEAR EXTENSION v0.5.6
+v0.5.7: Display version cleanup. Removed the visible Offline v24 label.
+
+LAND OF EEM OWLBEAR EXTENSION v0.5.7
 
 GitHub repository: https://github.com/metalpigart/land-of-eem-owlbear
 
@@ -14,4 +16,4 @@ GitHub repository: https://github.com/metalpigart/land-of-eem-owlbear
 The username is metalpigart (NO hyphen); this release corrects the manifest and the right-click token icon URL.
 A successful GitHub commit does not mean Pages has finished deploying.
 
-For v0.5.6: URL/path repair only; character sheet and Folk builder behavior remain as v0.5.5.
+For v0.5.7: URL/path repair only; character sheet and Folk builder behavior remain as v0.5.5.

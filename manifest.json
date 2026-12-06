@@ -1,16 +1,16 @@
 {
   "name": "Land of Eem Character Sheet",
-  "version": "0.5.6",
+  "version": "0.5.7",
   "manifest_version": 1,
   "description": "Shared Land of Eem character builder plus Owlbear token sheet, dice, and GM tools.",
   "author": "metalpig - Unofficial Land of Eem Tool",
-  "icon": "https://metalpigart.github.io/land-of-eem-owlbear/icon.svg?v=056",
+  "icon": "https://metalpigart.github.io/land-of-eem-owlbear/icon.svg?v=057",
   "action": {
     "title": "Land of Eem Character Sheet",
-    "icon": "https://metalpigart.github.io/land-of-eem-owlbear/icon.svg?v=056",
-    "popover": "https://metalpigart.github.io/land-of-eem-owlbear/index.html?v=056",
+    "icon": "https://metalpigart.github.io/land-of-eem-owlbear/icon.svg?v=057",
+    "popover": "https://metalpigart.github.io/land-of-eem-owlbear/index.html?v=057",
     "height": 780,
     "width": 820
   },
-  "background_url": "https://metalpigart.github.io/land-of-eem-owlbear/background.html?v=056"
+  "background_url": "https://metalpigart.github.io/land-of-eem-owlbear/background.html?v=057"
 }
