@@ -1,0 +1,367 @@
+:root { font-family: Arial, Helvetica, sans-serif; color:#342f2a; background:#f5eadc; font-synthesis:none; }
+*{box-sizing:border-box} body{margin:0;min-width:360px;background:#f7eedf} header{position:sticky;top:0;z-index:10;padding:10px 14px 8px;background:#fff8ed;border-bottom:2px solid #cc8b21}.brand{display:flex;gap:10px;align-items:center}.brand strong{display:block;font:800 20px Georgia,serif;letter-spacing:.08em}.brand span{display:block;font:700 9px/1.2 Arial;letter-spacing:.18em;color:#766f65}.mark{width:38px;height:38px;display:grid;place-items:center;border:2px solid #234531;border-radius:8px;background:#f3e8c8;color:#234531;font:900 27px Georgia,serif}.status{margin-top:4px;min-height:13px;font:600 10px Arial;color:#8a4030}main{padding:9px 12px 72px}.utility-row{display:flex;gap:8px;margin-bottom:8px}.token-tools{display:flex;gap:6px;flex:1}.token-tools select{flex:1}.hero-card{display:grid;grid-template-columns:1.2fr 1.5fr 76px;gap:10px;align-items:end;background:#fffaf2;border:2px solid #cc8b21;padding:10px 12px;margin-bottom:0}.identity-pair{display:grid;grid-template-columns:1fr 1fr;gap:6px}.identity-pair label:last-child{grid-column:1 / -1}.name-block .pronouns{margin-top:5px}.level-chip{align-self:stretch;display:grid;grid-template-columns:1fr 1fr;align-items:center;border:2px solid #cc8b21;background:white;text-align:center}.level-chip span{font-weight:800;color:#c67e14}.level-chip b{font-size:18px}.level-chip input{border:0;border-top:1px solid #cc8b21;border-radius:0;margin:0;text-align:center;padding:4px}.tabs{display:flex;background:#cf922b;margin:0 0 8px}.tabs button{background:transparent;border:0;border-radius:0;padding:9px 16px;font-weight:800}.tabs button.active{background:#fffaf2;color:#b87414;box-shadow:inset 0 2px 0 #cc8b21}.tab-page{background:#fffaf2;border:2px solid #cc8b21;border-top:0;padding:12px;min-height:520px}.main-layout{display:grid;grid-template-columns:230px 1fr;gap:14px}.attribute-column{border-right:2px solid #e2bb76;padding-right:12px}.attribute-card{border-bottom:2px solid #cc8b21;padding:7px 0 9px}.attribute-card:last-child{border-bottom:0}.attribute-head{display:flex;align-items:center;justify-content:space-between}.attribute-head strong{font:900 16px Arial;color:#bf7f1b}.attribute-head input{width:54px;text-align:center;font-weight:900}.attribute-skills{margin-top:4px}.skill-row{display:grid;grid-template-columns:1fr 54px;align-items:center;gap:8px;padding:2px 0}.skill-row span{font-size:12px}.skill-row input{text-align:center;padding:4px}.main-content{min-width:0}.compact-vitals{display:grid;grid-template-columns:1.3fr repeat(5,.8fr);gap:6px;margin-bottom:10px}.stat{text-align:center}.stat>span{display:block;font-size:9px;font-weight:900;color:#bd7c19;letter-spacing:.05em}.stat input{padding:5px;text-align:center;font-weight:800}.stat div{display:grid;grid-template-columns:1fr auto 1fr;gap:3px;align-items:center}.two-col-features{display:grid;grid-template-columns:1fr 1fr;gap:9px}.feature-panel{border-top:2px solid #cc8b21;margin-top:9px;padding-top:6px}.feature-panel h3{margin:0 0 5px;font-size:14px;color:#be7d1a;text-transform:uppercase;letter-spacing:.05em}.feature-list{margin:0;padding:0;list-style:none}.feature-list li{padding:5px 7px;border-bottom:1px solid #e5dfd7;background:#fafafa;font:12px/1.35 Arial;white-space:pre-line}.feature-list li:nth-child(even){background:#f1f1f1}.feature-list li.empty{color:#999;font-style:italic}.inventory-summary{display:flex;gap:14px;align-items:center;background:#cf922b;color:white;padding:8px 10px;margin-bottom:9px}.inventory-summary span{font-size:11px}.inventory-table{width:100%;border-collapse:collapse}.inventory-table th{text-align:left;background:#f3dfbd;color:#9e6513;padding:7px;font-size:10px;text-transform:uppercase}.inventory-table td{border-bottom:1px solid #e5dfd7;padding:4px}.inventory-table td:first-child,.inventory-table th:first-child{width:52px;text-align:center}.inventory-table td:nth-child(3),.inventory-table th:nth-child(3){width:65px}.inventory-table .source{width:100px;font-size:10px;color:#777}.wear-check{width:auto;margin:0}.inventory-name,.inventory-slots{margin:0;padding:5px}.smallBtn{margin-top:9px;background:#cf922b}.background-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.background-grid .wide{grid-column:1 / -1}.background-grid textarea{min-height:116px}.actions{position:fixed;left:12px;right:12px;bottom:8px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;z-index:20}label{display:block;font:800 9px Arial;text-transform:uppercase;letter-spacing:.08em;color:#a96813}input,textarea,select{width:100%;border:1px solid #b99a6e;border-radius:4px;padding:7px;margin-top:3px;background:white;color:#2b2925;font:13px Georgia,serif}textarea{resize:vertical;text-transform:none}button,.fileBtn{border:0;border-radius:5px;background:#2f513a;color:white;padding:8px 11px;font:800 11px Arial;cursor:pointer;white-space:nowrap}.secondary{background:#8b7756}.fileBtn input{display:none}@media(max-width:620px){.hero-card{grid-template-columns:1fr}.identity-pair{grid-template-columns:1fr 1fr}.level-chip{grid-template-columns:1fr 1fr}.main-layout{grid-template-columns:1fr}.attribute-column{border-right:0;border-bottom:2px solid #e2bb76;padding-right:0;padding-bottom:8px}.attribute-column{display:grid;grid-template-columns:1fr 1fr;gap:8px}.attribute-card{border:1px solid #e0bd80;padding:7px}.compact-vitals{grid-template-columns:repeat(3,1fr)}.two-col-features,.background-grid{grid-template-columns:1fr}.background-grid .wide{grid-column:auto}.utility-row{flex-direction:column}}
+
+.popout-body{min-width:540px}.popout-main{padding-bottom:20px}.popout-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:10px}.popout-actions button{min-width:150px}.popout-actions button:disabled{opacity:.5;cursor:not-allowed}@media(max-width:700px){.popout-body{min-width:360px}.popout-actions{flex-direction:column}.actions{grid-template-columns:1fr}}
+
+.inventory-buttons{display:flex;gap:8px;flex-wrap:wrap}.magnificent-row td{background:#fff6df}.magnificent-detail td{background:#fffaf0;padding:8px 8px 10px}.mag-meta{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px}.trait-edit{display:grid;grid-template-columns:150px 1fr;gap:6px;margin:5px 0}.trait-edit input,.mag-meta input{margin:0}.tinyBtn{padding:5px 8px;font-size:10px;background:#b97817}.addTraitBtn{margin-top:4px}.magnificent-row .inventory-name{font-weight:800;color:#7a4f10}@media(max-width:620px){.trait-edit,.mag-meta{grid-template-columns:1fr}}
+
+.item-name-row{display:flex;align-items:center;gap:6px;min-width:0}.item-name-row .inventory-name{flex:1;min-width:0}.trashBtn{flex:0 0 auto;width:30px;height:30px;padding:5px;border-radius:4px;background:transparent;color:#8d3f32;display:inline-grid;place-items:center}.trashBtn:hover{background:#f3ded7;color:#692a21}.trashBtn:focus-visible{outline:2px solid #8d3f32;outline-offset:1px}.trashBtn svg{width:17px;height:17px;fill:currentColor}.trait-edit{grid-template-columns:150px minmax(0,1fr) 30px;align-items:center}.traitTrashBtn{width:28px;height:28px;padding:5px}.magnificent-detail .addTraitBtn{margin-left:0}@media(max-width:620px){.trait-edit{grid-template-columns:1fr 30px}.trait-edit input:nth-child(2){grid-column:1 / 2}.traitTrashBtn{grid-column:2;grid-row:1 / span 2;align-self:center}}
+
+/* v0.2.6 modifier hierarchy and equipment markers */
+.nested-skill{padding-left:18px;position:relative}.nested-skill:before{content:"";position:absolute;left:5px;top:50%;width:7px;border-top:1px solid #d5b071}.item-marker{font:900 18px/1 Georgia,serif;color:#a96813;flex:0 0 auto}.stat>span{white-space:nowrap}.inventory-summary:after{content:"* weapon   † Block includes equipped armor/item modifiers";margin-left:auto;font-size:9px;opacity:.9}.attribute-head input,.skill-row input,.stat input{font-variant-numeric:tabular-nums}
+
+
+/* v0.2.7 persistent play layout */
+.sheet-workspace{display:grid;grid-template-columns:230px minmax(0,1fr);align-items:start;background:#fffaf2;border:2px solid #cc8b21;border-top:0;min-height:600px}
+.workspace-right{min-width:0;background:#fffaf2}
+.sticky-attributes{position:sticky;top:66px;z-index:8;align-self:start;max-height:calc(100vh - 78px);overflow:auto;background:#fffaf2;border-right:2px solid #e2bb76;padding:8px 12px}
+.sticky-vitals{position:sticky;top:66px;z-index:9;background:#fffaf2;border-bottom:2px solid #cc8b21;padding:8px 10px;margin:0}
+.workspace-tabs{margin:0;border-bottom:1px solid #c98723}
+.dynamic-panel{min-width:0}
+.dynamic-panel .tab-page{border:0;padding:10px 12px;min-height:520px}
+.roll-link{appearance:none;border:0;background:transparent;color:inherit;padding:0;margin:0;border-radius:3px;font:inherit;font-weight:inherit;text-align:left;cursor:pointer;white-space:normal}
+.roll-link:hover{text-decoration:underline;color:#1f5a38;background:transparent}.roll-link:focus-visible{outline:2px solid #2f513a;outline-offset:2px}
+.skill-roll{font-size:12px}.stat-roll{display:block;width:100%;text-align:center;font-size:9px;font-weight:900;color:#bd7c19;letter-spacing:.05em}
+.roll-panel{border-bottom:2px solid #cc8b21;background:#fff4dc;padding:8px 10px}
+.roll-panel-head{display:flex;align-items:center;justify-content:space-between;color:#8d5811}.roll-panel-head strong{text-transform:uppercase;font-size:12px;letter-spacing:.05em}.roll-close{background:transparent;color:#8d5811;font-size:20px;line-height:1;padding:0 5px}
+.attack-options{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0}.attack-options input,.attack-options select{margin-top:2px}
+.roll-modes{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.roll-modes button{background:#2f513a;padding:6px 10px}.roll-result{margin-top:8px;border-left:4px solid #2f513a;background:white;padding:7px 9px;display:grid;gap:3px}.roll-result strong{color:#2f513a}.roll-result span{font-size:12px}.roll-result small{color:#6b6257}
+.journal-page label{font-size:11px}.journal-textarea{min-height:620px;font:14px/1.5 Georgia,serif;text-transform:none;background:repeating-linear-gradient(to bottom,#fff 0,#fff 27px,#eadfce 28px)}
+@media(max-width:700px){.sheet-workspace{grid-template-columns:1fr}.sticky-attributes{position:relative;top:auto;max-height:none;border-right:0;border-bottom:2px solid #e2bb76;display:grid;grid-template-columns:1fr 1fr;gap:8px}.sticky-vitals{top:66px}.workspace-right{border-left:0}.journal-textarea{min-height:420px}}
+
+/* v0.2.8 roll dialog */
+.attribute-roll{font:900 16px Arial;color:#bf7f1b;text-transform:uppercase}
+.roll-modal-backdrop{position:fixed;inset:0;z-index:1000;background:rgba(31,27,20,.45);display:grid;place-items:center;padding:18px}
+.roll-panel.roll-modal{width:min(430px,calc(100% - 12px));max-height:calc(100% - 24px);overflow:auto;border:2px solid #cc8b21;border-radius:10px;background:#fff8ed;padding:14px;box-shadow:0 12px 40px rgba(0,0,0,.28)}
+.roll-panel-head{margin-bottom:10px}.roll-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.roll-modes button{padding:10px 6px}.attack-options{display:grid;grid-template-columns:1fr 1fr;gap:10px}.roll-result{margin-top:12px;padding:10px;border:1px solid #d7b476;border-radius:6px;background:white;display:grid;gap:5px}.roll-result>strong{color:#8d5811;font-size:15px}.roll-result span,.roll-result small{font-family:Arial,sans-serif}.roll-close{min-width:36px;min-height:36px}
+
+/* v0.2.9 roll interaction hardening */
+.attribute-roll,.skill-roll,.stat-roll{pointer-events:auto;position:relative;z-index:1}
+.roll-result span,.roll-result strong{display:block;white-space:pre-wrap}
+.roll-result span{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+
+/* v0.3.2: broadcast preferences in the main character-sheet window */
+.broadcast-settings-button{position:absolute;right:12px;top:12px;background:#f1e5c7;color:#2b4636;border:1px solid #c98b27;font-size:11px;padding:7px 10px}
+header{position:sticky}
+.broadcast-settings{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end;background:#fff6e6;border:1px solid #c98b27;padding:12px;margin-bottom:10px;border-radius:6px}
+.broadcast-settings[hidden]{display:none}
+.broadcast-settings small{grid-column:1/-1;color:#745b38}
+@media(max-width:520px){.broadcast-settings{grid-template-columns:1fr}.broadcast-settings small{grid-column:1}.broadcast-settings-button{position:static;margin-top:4px}}
+
+/* v0.3.3: four attribute groups on one row in the embedded Owlbear popover only.
+   The detached sheet has body.popout-body and keeps its original layout. */
+@media (max-width: 900px) {
+  body:not(.popout-body) .sheet-workspace { display: block; }
+  body:not(.popout-body) .sticky-attributes {
+    position: relative; top: auto; max-height: none; overflow: visible;
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 5px; padding: 7px 6px 9px; border-right: 0;
+    border-bottom: 2px solid #e2bb76;
+  }
+  body:not(.popout-body) .attribute-card {
+    min-width: 0; margin: 0; padding: 5px 3px;
+    border: 1px solid #e0bd80; border-radius: 3px;
+  }
+  body:not(.popout-body) .attribute-head { gap: 2px; min-width: 0; }
+  body:not(.popout-body) .attribute-roll { font-size: 10px; padding: 2px 0; }
+  body:not(.popout-body) .attribute-head input {
+    width: 30px; min-width: 0; padding: 3px 1px; font-size: 10px;
+  }
+  body:not(.popout-body) .attribute-skills { margin-top: 6px; }
+  body:not(.popout-body) .skill-row {
+    grid-template-columns: minmax(0, 1fr) 29px; gap: 1px; padding: 2px 0;
+  }
+  body:not(.popout-body) .nested-skill { padding-left: 2px; }
+  body:not(.popout-body) .nested-skill::before { display: none; }
+  body:not(.popout-body) .skill-roll {
+    min-width: 0; padding: 2px 0; font-size: 9px;
+    overflow-wrap: anywhere; white-space: normal; text-align: left;
+  }
+  body:not(.popout-body) .skill-row input {
+    width: 29px; min-width: 0; padding: 3px 0; font-size: 10px;
+  }
+  body:not(.popout-body) .workspace-right { border-left: 0; min-width: 0; }
+  body:not(.popout-body) .sticky-vitals { top: 66px; }
+}
+
+/* v0.3.5.4: action buttons flow after all sheet content; never overlay fields. */
+body:not(.popout-body) main { padding-bottom: 12px; }
+body:not(.popout-body) .actions {
+  position: static; inset: auto; z-index: auto;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px; margin: 10px 0 0; padding: 0;
+}
+body:not(.popout-body) .actions button {
+  min-width: 0; width: 100%; padding: 8px 3px;
+  font: 700 10px/1.15 Arial, sans-serif; white-space: normal;
+}
+.extension-version {text-align:right; margin:7px 2px 1px; color:#806e50; font:10px Arial,sans-serif;}
+
+/* Ability-use tracking (character-specific; stored with token sheet) */
+.feature-list li.ability-entry{display:flex;align-items:flex-start;gap:9px}
+.ability-use-toggle{display:flex;align-items:center;gap:3px;flex:0 0 auto;cursor:pointer;white-space:nowrap;font:700 10px Arial,sans-serif;color:#946018;text-transform:none;letter-spacing:0}
+.ability-use-toggle input{width:15px;height:15px;margin:0;accent-color:#2f513a}
+.ability-entry-text{min-width:0;flex:1;white-space:pre-line}
+.ability-entry.ability-spent .ability-entry-text{opacity:.58}
+.ability-entry.ability-spent .ability-use-label{color:#2f513a}
+
+/* Character portrait */
+.hero-card{grid-template-columns:minmax(0,1.2fr) minmax(0,1.5fr) 65px 112px;align-items:center}
+.portrait-slot{min-width:0;align-self:start}
+.portrait-frame{height:100px;border:2px solid #cc8b21;background:#f1e7d6;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:3px}
+.portrait-frame img{width:100%;height:100%;object-fit:cover;display:block}
+.portrait-placeholder{font:italic 12px Georgia,serif;color:#947d5d}
+.portrait-url-label{display:block;font-size:8px;margin-top:4px}
+.portrait-url-label input{font-size:10px;padding:4px;width:100%;min-width:0}
+@media(max-width:620px){.hero-card{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 65px 96px;gap:6px}.hero-card .name-block{grid-column:1/3}.hero-card .identity-pair{grid-column:1/3}.hero-card .level-chip{grid-column:3;grid-row:1/3}.hero-card .portrait-slot{grid-column:4;grid-row:1/3}.portrait-frame{height:94px}}
+
+/* v0.3.5.12: custom attributes */
+.add-attribute-fields{display:grid;grid-template-columns:minmax(100px,1fr) minmax(160px,2fr) minmax(100px,1fr) auto;gap:8px;align-items:end}
+.add-attribute-fields label{min-width:0;font-size:11px;display:flex;flex-direction:column;gap:4px}
+.add-attribute-fields input,.add-attribute-fields select{width:100%;min-width:0;box-sizing:border-box}
+.added-attribute{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap}
+.added-plus{font-weight:900;color:#287046}
+.added-attribute small{font-size:10px;color:#82745d}
+.added-delete{margin-left:auto;flex-shrink:0}
+@media(max-width:700px){.add-attribute-fields{grid-template-columns:1fr 1fr}.add-attribute-fields label:nth-child(2){grid-column:span 2}}
+
+/* v0.3.5.13 compact attribute entry */
+.add-attribute-panel{padding:7px 10px}
+.add-attribute-details{width:100%}
+.add-attribute-toggle{display:inline-flex;align-items:center;cursor:pointer;border:1px solid #b88c45;border-radius:5px;background:#f2e5cd;color:#3b5039;font-weight:700;padding:7px 12px;font-size:12px;list-style:none;user-select:none}
+.add-attribute-toggle::-webkit-details-marker{display:none}
+.add-attribute-toggle:hover{background:#e9d4ad}
+.add-attribute-details[open] .add-attribute-toggle{margin-bottom:10px}
+.add-attribute-toggle:focus-visible{outline:2px solid #3b5039;outline-offset:2px}
+
+.builder-open-button{font-size:12px;white-space:nowrap;background:#f1dfb3;border:1px solid #ad802f;color:#283e32;border-radius:5px;padding:6px 8px;cursor:pointer}
+
+/* v0.4.1: Indented inventory special rules */
+.inventory-item-details{margin:3px 0 4px 14px;padding-left:8px;border-left:2px solid #d4b77e;color:#66543b;font-size:11px;line-height:1.4;white-space:pre-wrap;overflow-wrap:anywhere}
+.inventory-item-details>div+div{margin-top:2px}
+
+/* v0.4.2 - Inventory capacity and encumbrance */
+.inventory-capacity{display:flex;align-items:center;gap:14px;justify-content:space-between;border:2px solid #a48d61;background:#fff8ed;color:#294c38;padding:10px 14px;margin-bottom:0;border-radius:4px}
+.inventory-capacity-count{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.inventory-capacity-count strong{font:900 28px/1.1 Arial,sans-serif;font-variant-numeric:tabular-nums}
+.inventory-capacity-count span,.capacity-ok{font:700 12px Arial,sans-serif}
+.inventory-capacity.is-encumbered{background:#9f2225;border-color:#710f15;color:white}
+.inventory-capacity.is-encumbered .inventory-capacity-count strong{font-size:34px}
+.encumbered-alert{font:900 17px Arial,sans-serif;letter-spacing:.05em}
+.inventory-capacity-info{background:#f6eddd;color:#645239;border:1px solid #d6bc8a;border-top:0;padding:8px 12px;font:12px/1.5 Arial,sans-serif;margin-bottom:12px}
+@media(max-width:500px){.inventory-capacity{align-items:flex-start;flex-direction:column;gap:5px}.inventory-capacity-count strong{font-size:24px}}
+
+/* v0.4.3 compact inventory header and SRD Overburdened condition */
+.inventory-page .inventory-summary{display:flex;align-items:center;gap:14px;margin-bottom:0;flex-wrap:wrap}
+.inventory-page .inventory-summary>strong{font-size:17px}
+.inventory-page .inventory-summary>span{flex:1;min-width:130px;font-size:10px}
+.inventory-page .inventory-capacity{display:block;flex:none;border:0;background:transparent;color:white;padding:0;margin:0;border-radius:0}
+.inventory-page .inventory-capacity strong{font-size:13px;white-space:nowrap}
+.inventory-explanation{padding:5px 10px;font:11px/1.4 Arial,sans-serif;color:#765d34;background:#fff3df}
+.overburdened-warning{background:#a0090b;color:#fff;padding:9px 12px;display:flex;align-items:center;gap:14px;font:12px/1.4 Arial,sans-serif}
+.overburdened-warning[hidden]{display:none!important}
+.overburdened-warning strong{font-size:16px;white-space:nowrap}
+@media(max-width:500px){.overburdened-warning{align-items:flex-start;flex-direction:column;gap:4px}}
+
+/* v0.4.4 searchable equipment picker */
+.item-picker-backdrop{position:fixed;inset:0;background:#1b1816a8;z-index:9999;display:flex;justify-content:center;align-items:center;padding:12px}
+.item-picker{width:min(520px,100%);max-height:90vh;overflow:auto;background:#fff8ed;border:2px solid #cf912c;border-radius:9px;padding:14px;color:#342b1b;box-shadow:0 10px 45px #0007;display:grid;gap:10px}
+.item-picker-head{display:flex;justify-content:space-between;align-items:center;color:#a46b13;font-size:17px}
+.item-picker-head button{font-size:23px;border:0;background:none;cursor:pointer}
+.item-picker label{display:grid;gap:3px;font-size:12px;font-weight:700}
+.item-picker input,.item-picker select{width:100%;box-sizing:border-box;padding:8px;border:1px solid #b99c72;border-radius:4px}
+.item-picker-results{max-height:190px;overflow-y:auto;border:1px solid #d6bd91;background:white}
+.item-picker-result{display:flex;justify-content:space-between;gap:10px;width:100%;padding:8px 10px;background:white;border:0;border-bottom:1px solid #eee0c9;color:#33291b;text-align:left;cursor:pointer}
+.item-picker-result:hover{background:#f8ebd1}.item-picker-result small{color:#796b57;text-align:right}
+.item-picker-choice{display:grid;gap:8px;border-top:2px solid #c9912f;padding-top:10px}
+.item-picker-choice[hidden]{display:none}.item-picker-trait-desc{font-size:12px;color:#65573e;margin:0}
+#confirmItemPicker{background:#294e3b;color:white;padding:9px;border:0;border-radius:4px;cursor:pointer}
+#customItemPicker{background:transparent;border:1px solid #bca073;padding:8px;cursor:pointer}
+
+/* v0.4.5: item picker filters, accessible weapon rules and cancellation */
+.item-picker label select{width:100%;box-sizing:border-box;padding:8px;border:1px solid #c9a66b;border-radius:4px;background:#fff8ee;color:#49341a}
+.picker-footer{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:space-between;margin-top:10px}
+.picker-footer button{max-width:100%;min-height:32px}
+.weapon-rule-marker{position:relative;display:inline-flex;align-items:center;justify-content:center;cursor:help;font-weight:900;min-width:16px;min-height:20px;flex-shrink:0}
+.weapon-rule-marker:focus-visible{outline:2px solid #c7902b;outline-offset:2px}
+.weapon-rule-tooltip{display:none;position:absolute;z-index:100;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);width:max-content;max-width:min(330px,75vw);white-space:normal;padding:10px 12px;border:1px solid #bb8a31;border-radius:5px;background:#fff8eb;color:#4a3922;font-size:12px;line-height:1.4;font-weight:400;box-shadow:0 4px 18px #0003;text-align:left}
+.weapon-rule-tooltip span{display:block;margin:3px 0}
+.weapon-rule-marker:hover .weapon-rule-tooltip,.weapon-rule-marker:focus .weapon-rule-tooltip{display:block}
+
+/* v0.4.6 item selection rules */
+.item-picker-weapon-rules{margin:6px 0 12px;border-left:3px solid #c78b28;padding-left:10px;font:12px/1.45 Arial,sans-serif;color:#59462c}
+.item-picker-weapon-rules p{margin:3px 0}
+
+/* v0.4.8: no misleading empty character sheet before selecting a token */
+.choose-character-state{border:2px dashed #d09a39;border-radius:8px;padding:28px 20px;margin:16px 0;text-align:center;background:#fff9ef;color:#604524}
+.choose-character-state h2{margin:0 0 8px;color:#a66a14;font:700 24px Georgia,serif}
+.choose-character-state p{font-size:13px;max-width:480px;margin:0 auto;line-height:1.5}
+
+/* v0.5.0 temporary stat modifiers and inventory picker accessibility */
+#customItemPicker {color:#20231c !important; background:#f7e9ca !important;border:1px solid #a88545 !important}
+.temp-mod-wrap{display:inline-flex;align-items:center;gap:2px;margin-left:3px;min-width:0;vertical-align:middle;color:#1e8b51!important;font:700 9px Arial,sans-serif!important;text-transform:none!important}
+.temp-mod-wrap span{font-size:8px!important;color:#16834a!important}
+.temp-mod-wrap input.temp-mod{box-sizing:border-box;width:37px!important;min-width:34px!important;max-width:40px!important; padding:3px 2px!important;font:700 12px Arial,sans-serif!important;text-align:center;color:#16834a!important;border:1px solid #2d9860!important;background:#edf9f0!important}
+.attribute-head,.skill-row{display:flex;align-items:center;min-width:0}
+.skill-row .temp-mod-wrap,.attribute-head .temp-mod-wrap{margin-left:3px}
+.compact-vitals .temp-mod-wrap{justify-content:center;margin-top:2px}
+.session-reset-button{border:1px solid #ba8d3b;background:#f6ecd4;color:#2b4b3a;font:700 10px Arial,sans-serif;cursor:pointer;padding:5px;max-width:105px;align-self:end}
+.session-reset-button:hover{background:#e8d6a4}
+
+/* v0.5.1: compact, aligned temporary modifier layout */
+.temp-mod-wrap {display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:1px!important;margin:0!important;width:37px;flex:0 0 37px;min-width:0!important;text-align:center;line-height:1}
+.temp-mod-wrap>span {display:block;font:700 8px/1 Arial,sans-serif!important;letter-spacing:.02em;color:#806f58!important;text-transform:uppercase}
+.temp-control {display:flex!important;align-items:center!important;gap:0!important;width:37px;min-width:0;border:1px solid #259158;border-radius:4px;background:#eff9f1;overflow:hidden}
+.temp-control .temp-sign {display:block;flex:0 0 9px;font:900 10px Arial,sans-serif;color:#177c42;text-align:right}
+.temp-mod-wrap .temp-control input.temp-mod {width:26px!important;min-width:0!important;max-width:none!important;flex:1!important;box-sizing:border-box!important;border:0!important;border-radius:0!important;background:transparent!important;margin:0!important;padding:3px 0!important;text-align:center!important;font:800 11px Arial,sans-serif!important;color:#177c42!important;appearance:textfield;-moz-appearance:textfield}
+.temp-mod-wrap input.temp-mod::-webkit-inner-spin-button,.temp-mod-wrap input.temp-mod::-webkit-outer-spin-button {appearance:none;margin:0}
+.temp-mod-wrap.temp-negative .temp-control {border-color:#be5144;background:#fff1ed}
+.temp-mod-wrap.temp-negative .temp-sign,.temp-mod-wrap.temp-negative input.temp-mod {color:#b23126!important}
+.attribute-head,.skill-row{display:grid!important;grid-template-columns:minmax(0,1fr) 43px 37px!important;gap:4px!important;align-items:center!important;min-width:0!important}
+.attribute-head>input:not(.temp-mod),.skill-row>input:not(.temp-mod){width:43px!important;min-width:0!important;max-width:43px!important;margin:0!important;padding:4px 1px!important}
+.attribute-head .roll-link,.skill-row .roll-link{min-width:0;overflow-wrap:anywhere;text-align:left}
+.compact-vitals>.stat{min-width:0}
+.compact-vitals>.stat>.temp-mod-wrap{margin:3px auto 0!important}
+.compact-vitals .stat.courage>div{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:start;gap:3px}
+.courage-max-area{display:flex;flex-direction:column;align-items:center;min-width:0}
+.courage-max-area>input{min-width:0;width:100%}
+.courage-max-area .temp-mod-wrap{margin:3px auto 0!important}
+.session-reset-button{position:static!important;max-width:none!important;align-self:auto!important;margin:4px 8px 3px 0;padding:7px 9px!important;white-space:nowrap}
+.hero-card .portrait-slot{grid-row:auto}
+.feature-add{margin-top:7px}
+.feature-add .add-attribute-fields{grid-template-columns:minmax(0,2fr) minmax(0,1.3fr) auto}
+.feature-add .add-attribute-toggle{font-size:10px;padding:5px 9px}
+.feature-add .smallBtn{margin:0;align-self:end}
+body:not(.popout-body) .attribute-head,body:not(.popout-body) .skill-row{grid-template-columns:minmax(0,1fr) 28px 32px!important;gap:2px!important}
+body:not(.popout-body) .attribute-head>input:not(.temp-mod),body:not(.popout-body) .skill-row>input:not(.temp-mod){width:28px!important;max-width:28px!important;font-size:9px!important}
+body:not(.popout-body) .temp-mod-wrap{width:32px;flex-basis:32px}
+body:not(.popout-body) .temp-control{width:32px}
+body:not(.popout-body) .temp-control .temp-sign{flex-basis:8px}
+body:not(.popout-body) .temp-mod-wrap .temp-control input.temp-mod{width:23px!important;font-size:10px!important}
+body.popout-body .sheet-workspace{grid-template-columns:230px minmax(0,1fr)}
+body.popout-body .attribute-column{min-width:0;overflow:visible}
+body.popout-body .attribute-card{min-width:0}
+body.popout-body .attribute-head,body.popout-body .skill-row{width:100%;min-width:0}
+@media(max-width:700px){.feature-add .add-attribute-fields{grid-template-columns:1fr 1fr}.feature-add .smallBtn{grid-column:1 / -1}.feature-add .add-attribute-fields label:nth-child(2){grid-column:auto}}
+
+/* v0.5.2: native numeric TEMP steppers and mount details */
+.temp-mod-wrap,.temp-mod-wrap .temp-control{width:55px!important;flex-basis:55px!important}
+.temp-mod-wrap .temp-control{position:relative;overflow:visible;min-height:27px}
+.temp-mod-wrap .temp-control input.temp-mod{appearance:auto!important;-moz-appearance:auto!important;width:100%!important;padding:3px 1px 3px 9px!important;font:700 11px Arial,sans-serif!important;min-width:0!important}
+.temp-mod-wrap input.temp-mod::-webkit-inner-spin-button,.temp-mod-wrap input.temp-mod::-webkit-outer-spin-button {appearance:auto!important;opacity:1!important;cursor:pointer}
+.temp-control .temp-sign{position:absolute;left:2px;top:50%;transform:translateY(-50%);width:8px;pointer-events:none;font-size:10px!important}
+.temp-mod-wrap.temp-negative .temp-sign{visibility:hidden} /* native number field already includes its minus sign */
+.attribute-head,.skill-row{grid-template-columns:minmax(0,1fr) 40px 55px!important;gap:4px!important}
+body:not(.popout-body) .attribute-head,body:not(.popout-body) .skill-row{grid-template-columns:minmax(0,1fr) 27px 48px!important;gap:2px!important}
+body:not(.popout-body) .temp-mod-wrap,body:not(.popout-body) .temp-control{width:48px!important;flex-basis:48px!important}
+body.popout-body .attribute-head,body.popout-body .skill-row{grid-template-columns:minmax(0,1fr) 40px 55px!important}
+.session-reset-button{position:absolute!important;top:48px;right:12px;left:auto;margin:0!important;z-index:11;border:1px solid #ad802f!important;background:#f1dfb3!important;color:#283e32!important;border-radius:5px!important;font:800 12px Arial,sans-serif!important;padding:6px 8px!important;white-space:nowrap}
+header{min-height:92px;padding-right:150px}
+.broadcast-settings-button{right:12px;top:10px}
+.mount-page h3{margin:0 0 12px;color:#ac6e18;font-size:17px}
+.mount-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.mount-fields .mount-wide{grid-column:1/-1}
+.mount-fields textarea{min-height:110px;line-height:1.4}
+.mount-help{font:12px/1.5 Arial;color:#73624a;margin-top:16px}
+@media(max-width:520px){.mount-fields{grid-template-columns:1fr}.mount-fields .mount-wide{grid-column:1}.session-reset-button{top:50px;right:8px;font-size:11px!important}header{padding-right:115px}}
+
+/* v0.5.4: consistent skill stat/temp sizes, header alignment and mount equipment */
+.attribute-head,.skill-row,
+body:not(.popout-body) .attribute-head,body:not(.popout-body) .skill-row,
+body.popout-body .attribute-head,body.popout-body .skill-row{
+  grid-template-columns:minmax(0,1fr) 52px 52px!important;
+  gap:5px!important;min-width:0!important;
+}
+.attribute-head>input:not(.temp-mod),.skill-row>input:not(.temp-mod),
+body:not(.popout-body) .attribute-head>input:not(.temp-mod),body:not(.popout-body) .skill-row>input:not(.temp-mod){
+  width:52px!important;min-width:52px!important;max-width:52px!important;
+  min-height:29px!important;padding:4px 2px!important;font-size:12px!important;
+  box-sizing:border-box!important;
+}
+.temp-mod-wrap,body:not(.popout-body) .temp-mod-wrap,body.popout-body .temp-mod-wrap,
+.temp-mod-wrap .temp-control,body:not(.popout-body) .temp-control,body.popout-body .temp-control{
+  width:52px!important;min-width:52px!important;max-width:52px!important;flex-basis:52px!important;
+  box-sizing:border-box!important;
+}
+.temp-mod-wrap .temp-control{min-height:29px!important}
+/* Use the same header row as Character Builder, while keeping Session Reset to the right. */
+header{position:sticky!important;min-height:0!important;padding-right:14px!important;
+  display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:7px!important}
+header .brand{margin-right:auto;min-width:160px}
+header .status{flex-basis:100%;order:10;margin:0}
+header .session-reset-button,header .broadcast-settings-button{
+  position:static!important;top:auto!important;right:auto!important;left:auto!important;
+  margin:0!important;align-self:center!important;min-height:31px!important;
+}
+header .session-reset-button{margin-left:auto!important;padding:7px 9px!important}
+header .builder-open-button,header .gm-toggle,header .broadcast-settings-button{align-self:center!important}
+.mount-inventory-head{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:#ce922d;color:#fff;padding:8px 12px;margin:15px 0 6px}
+.mount-inventory-head h4{font:800 14px Arial,sans-serif;margin:0}
+.mount-inventory-head span{font:700 12px Arial,sans-serif}
+.mount-item-row{display:grid;grid-template-columns:minmax(0,1.4fr) 75px minmax(0,2fr) 32px;gap:8px;
+  align-items:end;margin-bottom:7px}
+.mount-item-row input{min-width:0}
+.mount-remove-item{font-size:20px;line-height:1;min-height:32px;padding:4px;background:#9f3732}
+.mount-add-item{background:#ca8e29;color:#fff;margin-top:7px}
+@media(max-width:600px){.mount-item-row{grid-template-columns:minmax(0,1fr) 70px 32px}
+  .mount-item-row label:nth-child(3){grid-column:1/-1;grid-row:2}
+  header .brand{min-width:130px}}
+
+/* v0.5.4: exact square modifier fields and dropdown action row. */
+body:not(.popout-body) .attribute-head,
+body:not(.popout-body) .skill-row {
+  grid-template-columns:minmax(0,1fr) 30px 30px!important;
+  gap:4px!important;
+}
+body.popout-body .attribute-head,
+body.popout-body .skill-row {
+  grid-template-columns:minmax(0,1fr) 42px 42px!important;
+  gap:5px!important;
+}
+body:not(.popout-body) .attribute-head>input:not(.temp-mod),
+body:not(.popout-body) .skill-row>input:not(.temp-mod),
+body:not(.popout-body) .temp-mod-wrap,
+body:not(.popout-body) .temp-mod-wrap .temp-control {
+  width:30px!important;min-width:30px!important;max-width:30px!important;
+  flex-basis:30px!important;box-sizing:border-box!important;
+}
+body.popout-body .attribute-head>input:not(.temp-mod),
+body.popout-body .skill-row>input:not(.temp-mod),
+body.popout-body .temp-mod-wrap,
+body.popout-body .temp-mod-wrap .temp-control {
+  width:42px!important;min-width:42px!important;max-width:42px!important;
+  flex-basis:42px!important;box-sizing:border-box!important;
+}
+body:not(.popout-body) .attribute-head>input:not(.temp-mod),
+body:not(.popout-body) .skill-row>input:not(.temp-mod),
+body:not(.popout-body) .temp-mod-wrap .temp-control {
+  height:30px!important;min-height:30px!important;max-height:30px!important;
+  padding:0!important;
+}
+body.popout-body .attribute-head>input:not(.temp-mod),
+body.popout-body .skill-row>input:not(.temp-mod),
+body.popout-body .temp-mod-wrap .temp-control {
+  height:42px!important;min-height:42px!important;max-height:42px!important;
+}
+body:not(.popout-body) .temp-mod-wrap .temp-control input.temp-mod {
+  font-size:10px!important;padding:2px 0 2px 8px!important;
+}
+body:not(.popout-body) .temp-control .temp-sign{left:1px!important;font-size:9px!important}
+/* Header: brand and broadcast above, builder/GM/reset share a row. */
+body:not(.popout-body) header {
+  display:grid!important;
+  grid-template-columns:max-content max-content minmax(0,1fr)!important;
+  grid-template-rows:auto auto auto!important;
+  column-gap:8px!important;row-gap:3px!important;
+  align-items:center!important;
+}
+body:not(.popout-body) header .brand {grid-column:1 / 3;grid-row:1;margin:0!important}
+body:not(.popout-body) header #broadcastSettingsBtn {grid-column:3;grid-row:1;justify-self:end}
+body:not(.popout-body) header .status {grid-column:1 / -1;grid-row:2;min-height:12px!important}
+body:not(.popout-body) header #builderOpenBtn {grid-column:1;grid-row:3;justify-self:start}
+body:not(.popout-body) header #gmToggleBtn {grid-column:2;grid-row:3;justify-self:start}
+body:not(.popout-body) header #sessionResetBtn {
+  grid-column:3;grid-row:3;justify-self:end;
+  margin:0!important;align-self:center!important;position:static!important;
+}
