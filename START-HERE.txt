@@ -1,4 +1,6 @@
-v0.5.7: Display version cleanup. Removed the visible Offline v24 label.
+v0.5.8: Dropdown cache-busting fix. Publish all files and use manifest.json?v=058.
+
+v0.5.8: Display version cleanup. Removed the visible Offline v24 label.
 
 LAND OF EEM OWLBEAR EXTENSION v0.5.7
 

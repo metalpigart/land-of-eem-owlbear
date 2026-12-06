@@ -1,3 +1,12 @@
+# v0.5.8 - Fix stale Owlbear dropdown caused by cached JavaScript (2026-12-05)
+- The unselected-character dropdown, selected-character sheet and pop-out all display v0.5.8.
+- Cache-busting query parameters added to the HTML entrypoint scripts and stylesheets.
+- The local JavaScript imports now use versioned URLs, preventing old cached modules from overriding a new release.
+- Manifest action and background URLs advance to ?v=058.
+- No changes to character rules or sheet data. Matching standalone v0.5.8 included.
+
+---
+
 # v0.5.7 - Matching visible versions and removing Offline v24 (2026-12-05)
 
 - Both Owlbear and Standalone are packaged at v0.5.7.
