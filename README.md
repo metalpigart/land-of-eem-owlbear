@@ -1,9 +1,16 @@
-# v0.5.8 - Fix stale Owlbear dropdown caused by cached JavaScript (2026-12-05)
-- The unselected-character dropdown, selected-character sheet and pop-out all display v0.5.8.
+## v0.5.9 - Supplied Folk portraits (2026-12-06)
+
+- Replaced all 16 Folk selection portraits with the user's individual transparent WebP illustrations.
+- Applies to the standalone and Owlbear-integrated Character Builder.
+- Folk names, cultural descriptions, rule choices, and character data remain unchanged.
+- Kept matching package versions and versioned Owlbear resources to reduce stale caching.
+
+# v0.5.9 - Fix stale Owlbear dropdown caused by cached JavaScript (2026-12-05)
+- The unselected-character dropdown, selected-character sheet and pop-out all display v0.5.9.
 - Cache-busting query parameters added to the HTML entrypoint scripts and stylesheets.
 - The local JavaScript imports now use versioned URLs, preventing old cached modules from overriding a new release.
-- Manifest action and background URLs advance to ?v=058.
-- No changes to character rules or sheet data. Matching standalone v0.5.8 included.
+- Manifest action and background URLs advance to ?v=059.
+- No changes to character rules or sheet data. Matching standalone v0.5.9 included.
 
 ---
 
