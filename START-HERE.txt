@@ -1,13 +1,17 @@
-LAND OF EEM OWLBEAR UPDATE v0.2.5
+LAND OF EEM OWLBEAR EXTENSION v0.5.6
 
-This version adds progression-aware import for leveled characters, including the uploaded level 10 Knight-Errant format.
+GitHub repository: https://github.com/metalpigart/land-of-eem-owlbear
 
-Upload everything in this folder over the existing files in your GitHub repository.
+1. Unzip this archive. Upload its CONTENTS to the ROOT of the land-of-eem-owlbear repository (main).
+   manifest.json, index.html, background.html and folk-art/ must be at the root.
+2. Under Settings > Pages, select Deploy from a branch, main, /(root).
+3. Confirm this exact URL shows JSON (not a 404):
+   https://metalpigart.github.io/land-of-eem-owlbear/manifest.json
+4. Install this URL using Owlbear Rodeo > Profile > Extensions > Add custom extension:
+   https://metalpigart.github.io/land-of-eem-owlbear/manifest.json?v=056
+5. Enable the extension in the Owlbear room. Completely close and reopen the browser if cached.
 
-After GitHub Pages finishes deploying, update Owlbear using:
-https://metalpig-art.github.io/land-of-eem-owlbear/manifest.json?v=025
+The username is metalpigart (NO hyphen); this release corrects the manifest and the right-click token icon URL.
+A successful GitHub commit does not mean Pages has finished deploying.
 
-Fully close the Owlbear tab and reopen it after updating.
-
-
-v0.3.3: Embedded Owlbear sheet displays Vim, Vigor, Knack and Knowhow with their skills in a single four-column row. Detached pop-out layout unchanged.
+For v0.5.6: URL/path repair only; character sheet and Folk builder behavior remain as v0.5.5.

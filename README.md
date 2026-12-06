@@ -1,3 +1,13 @@
+# v0.5.6 - GitHub Pages manifest / hosting fix (2026-12-05)
+
+- Updated all four manifest resource links to `https://metalpigart.github.io/land-of-eem-owlbear/`.
+- Corrected the right-click token context-menu icon URL in `background.js`.
+- Added `?v=056` cache-busting queries on manifest resource URLs.
+- Replaced outdated START-HERE install instructions; corrected the repository username.
+- No character sheet rules or features changed from v0.5.5. Matching standalone package v0.5.6.
+
+---
+
 # v0.5.5 — Illustrated Folk selection (2026-12-05)
 
 - Folk selection in the character builder now displays a grid of clickable portrait cards rather than a name-only selector.
