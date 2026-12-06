@@ -1,3 +1,14 @@
+# v0.5.5 — Illustrated Folk selection (2026-12-05)
+
+- Folk selection in the character builder now displays a grid of clickable portrait cards rather than a name-only selector.
+- Each Folk card includes the user's supplied character illustration, starting size and skill choices, page reference, and a short cultural description.
+- Selecting a card retains the existing Folk bonus/penalty, perk, quirk, culture, and Homeland workflows.
+- Gnome remains constrained to the Gnome class when applicable.
+- Includes folk-art/ assets; upload that folder alongside the HTML file to GitHub Pages.
+- Matching Standalone and Owlbear releases are v0.5.5.
+
+---
+
 ## v0.5.4 — Exact modifier box sizes and dropdown header alignment
 - Dropdown Attribute/Skill and TEMP boxes are 30×30 pixels; pop-out boxes are 42×42 pixels.
 - Dropdown Session Reset shares the Character Builder / GM Page button row and remains right-aligned above the portrait.
