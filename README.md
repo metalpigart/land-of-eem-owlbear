@@ -1,16 +1,37 @@
-## v0.5.9 - Supplied Folk portraits (2026-12-06)
+v0.6.4 - Centered Folk accordion chevron (2026-12-06)
+- The open/close chevron is centered on the lower edge of each Folk card and the divider when expanded, matching the requested layout.
+- All Folk options and existing selection behavior are unchanged.
+- Matching standalone builder and Owlbear versions: v0.6.4.
+
+v0.6.4 - Folk selection layout refinement (2026-12-06)
+- Removed the down-chevron from each Folk card while retaining click-to-expand selection.
+- Expanded the Folk description to use the full available text column up to the card padding.
+- Retained full-width single-column Folk cards and all existing choices.
+
+v0.6.4 - Folk perk choice clarification (2026-12-06)
+- On the Folk step, the heading now reads: "Choose up to two perks (choosing two perks will cause the need to choose a quirk also)".
+- The rules and selection behavior are unchanged.
+
+v0.6.1 - Mushrum portrait path correction: added folk-art/mushrum.webp matching the Folk card name, with legacy mushroom.webp retained.
+
+v0.6.1 - Expanded Folk selection (2026-12-06)
+- Folk selection now uses one full-width card per Folk, with its complete description and portrait.
+- Selecting a Folk opens its size, skill bonus/penalty, culture, perk, quirk, and other choices directly within that card.
+- Click the selected Folk again to collapse; click it again to edit choices. All character data and .eem.json compatibility are preserved.
+
+## v0.6.1 - Supplied Folk portraits (2026-12-06)
 
 - Replaced all 16 Folk selection portraits with the user's individual transparent WebP illustrations.
 - Applies to the standalone and Owlbear-integrated Character Builder.
 - Folk names, cultural descriptions, rule choices, and character data remain unchanged.
 - Kept matching package versions and versioned Owlbear resources to reduce stale caching.
 
-# v0.5.9 - Fix stale Owlbear dropdown caused by cached JavaScript (2026-12-05)
-- The unselected-character dropdown, selected-character sheet and pop-out all display v0.5.9.
+# v0.6.1 - Fix stale Owlbear dropdown caused by cached JavaScript (2026-12-05)
+- The unselected-character dropdown, selected-character sheet and pop-out all display v0.6.1.
 - Cache-busting query parameters added to the HTML entrypoint scripts and stylesheets.
 - The local JavaScript imports now use versioned URLs, preventing old cached modules from overriding a new release.
-- Manifest action and background URLs advance to ?v=059.
-- No changes to character rules or sheet data. Matching standalone v0.5.9 included.
+- Manifest action and background URLs advance to ?v=064.
+- No changes to character rules or sheet data. Matching standalone v0.6.1 included.
 
 ---
 

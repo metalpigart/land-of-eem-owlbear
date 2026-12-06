@@ -1,6 +1,8 @@
-v0.5.9: Dropdown cache-busting fix. Publish all files and use manifest.json?v=059.
+v0.6.4: Folk perk heading clarification. Matching Owlbear release. Install using manifest.json?v=064.
 
-v0.5.9: Display version cleanup. Removed the visible Offline v24 label.
+v0.6.1: Dropdown cache-busting fix. Publish all files and use manifest.json?v=064.
+
+v0.6.1: Display version cleanup. Removed the visible Offline v24 label.
 
 LAND OF EEM OWLBEAR EXTENSION v0.5.7
 
@@ -20,4 +22,4 @@ A successful GitHub commit does not mean Pages has finished deploying.
 
 For v0.5.7: URL/path repair only; character sheet and Folk builder behavior remain as v0.5.5.
 
-v0.5.9: The Folk portrait cards use the 16 supplied individual WebP illustrations.
+v0.6.1: The Folk portrait cards use the 16 supplied individual WebP illustrations.
